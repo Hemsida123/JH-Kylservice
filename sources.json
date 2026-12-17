@@ -1,0 +1,78 @@
+{
+  "domain": "https://www.jhkylservice.com",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000199-90b4490b46/700/thumbnail_processed-026c687b-5d39-4f55-bbf7-a9090f12d5c7_OOy2MccU-3.webp?ph=a8c01b3578",
+      "role": "logo",
+      "alt": "",
+      "file": "00-logo.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000364-90bcb90bcd/FB_IMG_1753270005602.jpeg?ph=a8c01b3578",
+      "role": "hero",
+      "alt": "Kylservice och installation",
+      "file": "01-hero.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000226-7e9ec7e9ee/450/images-03.webp?ph=a8c01b3578",
+      "role": "photo",
+      "alt": "Kyla :: JH kylservice AB",
+      "file": "02-photo.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000034-a65e6a65e7/340669_212130805535791_2035857737_o.jpg?ph=a8c01b3578",
+      "role": "photo",
+      "alt": "Kyla :: JH kylservice AB",
+      "file": "03-photo.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000253-a074da074f/450/images-10.webp?ph=a8c01b3578",
+      "role": "photo",
+      "alt": "Värme :: JH kylservice AB",
+      "file": "04-photo.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000263-25f4925f4a/450/IMG_20220314_150938-1.webp?ph=a8c01b3578",
+      "role": "photo",
+      "alt": "Värme :: JH kylservice AB",
+      "file": "05-photo.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000252-9c68e9c68f/download-2-7.webp?ph=a8c01b3578",
+      "role": "photo",
+      "alt": "Ventilation :: JH kylservice AB",
+      "file": "06-photo.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000288-6acc06acc1/techservice-icombi-101-reparatur-wartung-suedeuropa-jrh2577-tif-557314-image-webl-fix725x370-0.jpg?ph=a8c01b3578",
+      "role": "photo",
+      "alt": "Storköksmaskin :: JH kylservice AB",
+      "file": "07-photo.webp",
+      "key": "jhkylservice"
+    },
+    {
+      "url": "https://a8c01b3578.clvaw-cdnwnd.com/4137bc973a7ae0834dfea9cd0043456f/200000290-d2c65d2c66/Screenshot_20230304-194018_Chrome-4.jpg?ph=a8c01b3578",
+      "role": "photo",
+      "alt": "Storköksmaskin :: JH kylservice AB",
+      "file": "08-photo.webp",
+      "key": "jhkylservice"
+    }
+  ],
+  "rating": [
+    4.9,
+    72,
+    "ChIJZWmh7ylxX0YRFFb2U5WzOHg"
+  ],
+  "trustpilot": null,
+  "reco": null,
+  "quotes_source": null,
+  "video": null
+}
